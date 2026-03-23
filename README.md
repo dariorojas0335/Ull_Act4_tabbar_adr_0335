@@ -1,16 +1,19 @@
 # myapp
 
-A new Flutter project.
+Lenguaje Dart Flutter, crear un proyecto con la temática de una empresa de construcción, van a ser 5 páginas principales las cuales se podran acceder desde un TABBAR en la parte inferior de la pagina. Estas 5 páginas van a ser inicio, empleados, clientes ,materiales,  proyectos. Estos van a ser paginas aparte que se van a guardar en la carpeta  "mis_paginas_tab".
 
-## Getting Started
+El diseño de estas 5 páginas debe de ser de un color verde y el titulo en letras blancas que diga "Dario´s Buildings" . En los tabs de las paginas, colocar aparte un icono que represente cada pantalla. 
 
-This project is a starting point for a Flutter application.
+En cada pantalla colocar una imágen en el centro sacada de la red.
 
-A few resources to get you started if this is your first Flutter project:
+Brinda todos los arvhivos solicitados
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+![alt text](image.png)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+![alt text](image-1.png)
+
+![alt text](image-2.png)
+
+![alt text](image-3.png)
+
+![alt text](image-4.png)
